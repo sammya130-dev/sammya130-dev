@@ -90,9 +90,6 @@ Open to:    Entry-level AI ops, data analytics & IT roles
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sammya130-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sammya130-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com?user=sammya130-dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
